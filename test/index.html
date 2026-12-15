@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head><meta name="robots" content="noindex" />
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>موديلي</title>
+    <meta name="theme-color" content="#F7F3EE" />
+    <link rel="manifest" href="/test/manifest.json" />
+    <link rel="apple-touch-icon" href="/test/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="موديلي" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      html, body { height: 100%; background: #F7F3EE; }
+      body { overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* سفاري بيكبّر الصفحة لما تكبس على خانة كتابة خطها أصغر من 16 */
+      input, textarea, select { font-size: 16px !important; }
+    </style>
+    <script>
+      // ذاكرة الموقع: بتخلّيه يفتح بدون نت، وبتستقبل الإشعارات
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () { navigator.serviceWorker.register('/test/sw.js', { scope: '/test/' }).catch(function () {}); });
+      }
+    </script>
+  <link rel="icon" href="/test/favicon.ico"/></head>
+  <body>
+    <noscript>لازم تفعّل JavaScript عشان يشتغل موديلي.</noscript>
+    <div id="root"></div>
+  <script src="/test/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/test/_expo/static/js/web/__common-2e843924509e6ab081825c06192ea669.js" defer></script><script src="/test/_expo/static/js/web/entry-15e08209419f910094a5cb3b482b37c1.js" defer></script>
+</body>
+</html>
